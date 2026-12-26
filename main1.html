@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1 ">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/home/favicon.svg" type="image/svg+xml">
+    <title>ИиВТ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">ИиВТ</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Главная</a>
+                <a href="#about">Образовательная программа</a>
+                <a href="#subjak">Дисциплины</a>
+                <a href="#semesterSelect">Преподаватели</a>
+                <a href="https://portal.oshtu.kg/#/schedule" target="_blank">Расписание</a>
+                
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Добро пожаловать в <br>образовательную <br>программу ИиВТ</h1>
+                <p>Здесь вы найдете всю актуальную информацию об ОП:направлениях подготовки, специальности и преподавателях.</p>
+                <a href="https://oshtu.kg/2024/10/09/kafedra-programmnoe-obespechenie-vychislitelnoj-tehniki-i-avtomatizirovannyh-sistem-2/" class="btn">Узнать больше</a>
+            </div>
+            <div class="hero-image">
+                <img src="/фото.png" alt="Фотография факультета ИИВТ">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Образовательная программа</h2>
+                <p>Образовательная программа и вычислительная техника в 2025 году, согласно решению Учёного совета Ошского технологического университета от 27 июня 2025 года о внедрении пилотных образовательных программ, а также в соответствии с положением об образовательной программе ОшТУ и её руководителе (приказ №338-ӨБ от 03.09.2025), была утверждена и внедрена образовательная программа в области информатики и вычислительной техники. Руководителем образовательной программы «Информатика и вычислительная техника» является кандидат технических наук, доцент Кадыркулова Нургул Козубековна</p>
+            </div>
+            
+            <div class="boxes-container">
+                <div class="box-card" onclick="toggleCard(this)">
+                    <div class="box-icon">💻</div>
+                    <h3> Образовательная программа “Информатика и вычислительная техника”</h3>
+                    <div class="card-details">
+                        <div>
+                            <p>Образовательная программа «Информатика и вычислительная техника» (ИиВТ) Ошского технологического университета готовит специалистов в области информационных технологий, программирования и вычислительных систем..</p>
+                            <p>В 2025 году программа была утверждена и внедрена в рамках пилотных образовательных программ ОшТУ. Руководитель образовательной программы — кандидат технических наук, доцент Кадыркулова Нургул Козубековна.</p>
+                            <h3>Направления обучения</h3>
+                            <p>Подготовка специалистов осуществляется на нескольких уровнях образования:</p>
+                            <ul>
+                                <li>Бакалавриат: информатика и вычислительная техника (710100).</li>
+                                <li>Магистратура: картография и геоинформатика (520500), информатика и технологии программирования (544319).</li>
+                                <li>Докторантура (PhD): картография и геоинформатика (520500).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="box-card" onclick="toggleCard(this)">
+                    <div class="box-icon">🎓</div>
+                    <h3>Бакалавриат</h3>
+                    <p>ОП 710100 -“Информатика и вычислительная техника”</p>
+                    <div class="card-details">
+                        <div>
+                            <p>Подготовка специалистов по направлению «Информатика и вычислительная техника» осуществляется в Ошском технологическом университете с 1992 года на основании государственной лицензии на ведение образовательной деятельности.</p>
+                            <p>Образовательная программа соответствует Государственным образовательным стандартам Кыргызской Республики (2015 и 2021 годов) и требованиям законодательства в сфере образования.</p>
+                            <p>С 2016 года выпускникам присваивается квалификация бакалавра.</p>
+                            <h3>Срок обучения:</h3>
+                            <ul>
+                                <li>4 года — на базе среднего общего образования;</li>
+                                <li>3 года — на базе среднего профессионального образования.</li>
+                            </ul>
+                            <p>Обучение проводится на дневном отделении на русском языке.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="box-card" onclick="toggleCard(this)">
+                    <div class="box-icon">📊</div>
+                    <h3>Магистратура</h3>
+                    <p>520500- Картография и геоинформатика</p>
+                    <div class="card-details">
+                        <div>
+                            <ul>
+                                <li><a style="color: #686868; text-decoration: none;" href="https://oshtu.kg/wp-content/uploads/2024/04/kig-oop-2024.pdf" target="_blank">ООП за 2024</a></li>
+                                <li><a style="color: #686868; text-decoration: none;" href="https://oshtu.kg/wp-content/uploads/2024/04/kig-model-vypusnika-2024.pdf" target="_blank">Модель выпусника ОшТУ </a></li>
+                                <li><a style="color: #686868; text-decoration: none;" href="https://oshtu.kg/wp-content/uploads/2024/04/kig-matricza-kompetenczii-oop-2024.pdf" target="_blank">Матрица компетенции ООП</a></li>
+                            </ul>
+                            <h3 style="margin-top: 10px;">544319- Информатика и технология программирования</h3>
+                            <ul>
+                                <li><a style="color: #686868; text-decoration: none;"  href="https://oshtu.kg/wp-content/uploads/2024/04/iitp-oop-2024.pdf" target="_blank">ООП за 2024</a></li>
+                                <li><a style="color: #686868; text-decoration: none;" href="https://oshtu.kg/wp-content/uploads/2024/04/iitp-model-vypusnika-2024.pdf" target="_blank">Модель выпусника ОшТУ </a></li>
+                                <li><a style="color: #686868; text-decoration: none;" href="https://oshtu.kg/wp-content/uploads/2024/04/iitp-matricza-kompetenczii-oop-2024.pdf" target="_blank">Матрица компетенции ООП</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="subjak" style="background-color: #030712; border-radius: 20px;">
+        <div style="color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold;"> 
+            &lt;/&gt;
+            <h2 style="margin-left:15px;">Дисциплины</h2>
+        </div>
+        <h3 style="color: #ffffff; text-align: center; margin-top: 10px;">Изучаем современные технологии и фундаментальные науки</h3>
+       
+        <div class="cards-container">
+            <!-- Карточка: Физика -->
+            <div class="card card-physics">
+                <div class="card-header">
+                    <div class="card-title">
+                        <div class="icon icon-purple">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(30 12 12)"></ellipse>
+                                <ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-30 12 12)"></ellipse>
+                            </svg>
+                        </div>
+                        <h3>Физика</h3>
+                    </div>
+                    <span class="badge badge-purple">• Наука</span>
+                </div>
+
+                <div class="preview-box physics-box">
+                    <div class="trajectory-line"></div>
+                    <div class="bouncing-ball"></div>
+                    <div class="shadow-glow"></div>
+                    <div class="formula">$g = 9.8\text{ м/с}^2$</div>
+                </div>
+
+                <div class="card-footer">
+                    <h4>Законы физики в действии</h4>
+                    <p>Изучайте движение, силу и другие законы природы.</p>
+                </div>
+            </div>
+            <div class="card card-operating_system">
+                <div class="card-header">
+                    <div class="card-title">
+                        <div class="icon icon-yellow">💻</div>
+                        <h3>Оп. Cистемы</h3>
+                    </div>
+                    <span class="badge badge-yellow">•технологии</span>
+                </div>
+
+                <div class="preview-box os-box">
+                    <div class="os-window">
+                        <div class="os-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="os-content">
+                            <p>user@iivt:~$ uname -a
+Linux core 6.8.0-generic x86_64
+<br> user@iivt:~$ top -n 1
+<br>   PID   USER     CPU%  MEM%  COMMAND
+<br>    1042  root     12.4   4.1  kernel_task
+<br>    2089  student   3.2   1.8  bash</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <h4>Управление компьютером</h4>
+                    <p>Понимание работы операционных систем и их роли в современных технологиях.</p>
+                </div>
+
+            </div>
+            <!-- english -->
+             <div class="card card-english">
+                <div class="card-header">
+                    <div class="card-title">
+                        <div class="icon icon-purple">EN</div>
+                        <h3>Английский язык</h3>
+                    </div>
+                    <span class="badge badge-purple">• Языки</span>
+                </div>
+
+                <div class="preview-box english-box">
+                    <pre class="code-content"><code><span class="keyword">
+[Technical English / IT Vocabulary]
+<br>> deploy   — развёртывание проекта
+<br> > debug    — поиск и устранение ошибок
+<br>> scalable — масштабируемый
+
+Status: Ready for global tech ✓
+                    </span></code></pre>
+                </div>
+
+                <div class="card-footer">
+                    <h4>Международное общение</h4>
+                    <p>Изучение английского языка для успешного общения в глобальном мире.</p>
+                </div>
+
+             </div>
+                
+             <!-- informatik -->
+             <div class="card card-informatics">
+                <div class="card-header">
+                    <div class="card-title">
+                        <div class="icon icon-blue">💾</div>
+                        <h3>Информатика</h3>
+                    </div>
+                    <span class="badge badge-blue">• Наука</span>
+                </div>
+                <div class="preview-box informatics-box">
+<pre class="code-content"><code><span class="keyword">def</span> <span class="func">binary_search</span>(arr, target):</code>
+<span class="keyword">left</span> = <span class="number">0</span>
+<span class="keyword">right</span> = <span class="func">len</span>(arr) - <span class="number">1</span>
+<span class="keyword">while</span> left <= right:
+    mid = (left + right) // 2
+<span class="keyword">if</span> arr[mid] == target:
+<span class="keyword">return</span> mid
+<span class="keyword">elif</span> arr[mid] < target:
+    left = mid + 1
+<span class="keyword">else</span>:
+    right = mid - 1
+<span class="keyword">return</span> -1</code></pre>
+                    </div>
+                </div>
+                    <!-- MATLAB / Maple -->
+                    <div class="card card-matlab">
+                        <div class="card-header">
+                            <div class="card-title">
+                                <div class="icon icon-red">∑</div>
+                        <h3>MATLAB</h3>
+                    </div>
+                    <span class="badge badge-red">• Инженерный софт</span>
+                </div>
+                
+                <div class="preview-box matlab-box">
+                    <pre class="code-content"><code><span class="keyword">syms</span> x
+<span class="keyword">y =</span> <span class="number">sin(x);</span>
+<span class="keyword">plot</span>(x, y);</code></pre>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <h4>Математическое моделирование</h4>
+                        <p>Использование MATLAB / Maple для решения математических задач.</p>
+                    </div>
+            </div>
+            
+            <!-- HTML / CSS -->
+            <div class="card card-html">
+                <div class="card-header">
+                    <div class="card-title">
+                        <div class="icon icon-green">&lt;/&gt;</div>
+                        <h3>HTML / CSS</h3>
+                    </div>
+                    <span class="badge badge-green">• Веб-разработка</span>
+                </div>
+                
+                <div class="preview-box code-window">
+                    <div class="window-dots">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <pre class="code-content"><code><span class="line-num">1</span> <span class="tag">&lt;html&gt;</span>
+<span class="line-num">2</span>   <span class="tag">&lt;head&gt;</span>
+<span class="line-num">3</span>     <span class="tag">&lt;title&gt;</span>ИИВТ<span class="tag">&lt;/title&gt;</span>
+<span class="line-num">4</span>   <span class="tag">&lt;/head&gt;</span>
+<span class="line-num">5</span>   <span class="tag">&lt;body&gt;</span>
+<span class="line-num">6</span>     <span class="tag">&lt;h1&gt;</span>Будущее начинается здесь<span class="tag">&lt;/h1&gt;</span>
+<span class="line-num">7</span>   <span class="tag">&lt;/body&gt;</span>
+<span class="line-num">8</span> <span class="tag">&lt;/html&gt;</span></code></pre>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <h4>Создание сайтов</h4>
+                        <p>Пишите код, который оживает в браузере.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-cpp">
+                    <div class="card-header">
+                    <div class="card-title">
+                        <div class="icon icon-blue">C++</div>
+                        <h3>C++</h3>
+                    </div>
+                    <span class="badge badge-blue">• Программирование</span>
+                </div>
+                
+                <div class="preview-box code-window">
+                    <pre class="code-content"><code><span class="keyword">#include</span> <span class="string">&lt;iostream&gt;</span>
+ <span class="keyword">using namespace</span> std;  
+ <span class="keyword">int</span> <span class="func">main</span>() {
+ cout &lt;&lt; <span class="string">"Hello, World!"</span>;
+<span class="keyword">return</span> <span class="number">0</span>;
+                        }</code></pre>
+                        <div class="terminal-output">
+                            <span class="play-btn">▶</span>
+                            <span class="output-text">Output: Hello, World!</span>
+                            <span class="check-icon">✓</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <h4>Программирование на C++</h4>
+                        <p>Разрабатывайте программы и решайте сложные задачи.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-math">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <div class="icon icon-orange">∑</div>
+                            <h3>Математика</h3>
+                    </div>
+                    <span class="badge badge-orange">• Точные науки</span>
+                </div>
+                
+                <div class="preview-box math-box">
+                    <div class="grid-lines"></div>
+                    <div class="axis axis-x"></div>
+                    <div class="axis axis-y"></div>
+                    
+                    <svg class="sine-wave" viewBox="0 0 260 120">
+                        <path d="M 0,60 Q 32.5,10 65,60 T 130,60 T 195,60 T 260,60" fill="none" stroke="#f97316" stroke-width="3" />
+                    </svg>
+                    
+                    <div class="math-formula">$y = \sin(x)$</div>
+                </div>
+                
+                <div class="card-footer">
+                    <h4>Язык Вселенной</h4>
+                    <p>Изучайте алгебру, геометрию и математический анализ.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<section class="teacher_section">
+    <h2 class="section-title">Преподаватели</h2>
+    <div class="custom-select-wrapper">
+        <div class="custom-select" id="semesterSelect">
+            <div class="custom-select__trigger">
+                <span id="selectedText">Выберите семестр</span>
+                <div class="arrow"></div>
+            </div>
+            <div class="custom-options">
+                <span class="custom-option selected" data-value="all">Все семестры</span>
+                <span class="custom-option" data-value="1">1 семестр</span>
+                <span class="custom-option" data-value="2">2 семестр</span>
+                <span class="custom-option" data-value="3">3 семестр</span>
+                <span class="custom-option" data-value="4">4 семестр</span>
+                <span class="custom-option" data-value="5">5 семестр</span>
+            </div>
+        </div>
+
+    </div>
+    <!-- spisac teachers -->
+     <div class="teachers-list" id="teachersList">
+        <!-- semester 1 -->
+        <div class="teacher-card" data-semester="1">
+            <div class="teacher-name">Кадыркулова Нургул Козубековна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Введение в специальность"</div>
+            <div class="teacher-degree">Экзамен</div>
+            
+        </div>
+        <div class="teacher-card" data-semester="1">
+            <div class="teacher-name">Шамшиева Акмарал Акбаралиевна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Информатика"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <div class="teacher-card" data-semester="1,2">
+            <div class="teacher-name">Коргонбекова Назира Торобайевна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Кыргызский язык и литература"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+         <div class="teacher-card" data-semester="1, 2">
+            <div class="teacher-name">Сапарова Гульмира Баатыровна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Математика"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+         <div class="teacher-card" data-semester="1">
+            <div class="teacher-name">Жанибекова Бактыгул Ашимовна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Русский язык"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+         <div class="teacher-card" data-semester="1">
+            <div class="teacher-name">Атакулова Мерим Абдыкеримовна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Русский язык"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <div class="teacher-card" data-semester="1,2">
+            <div class="teacher-name">Сатыбалдыев Абдимиталип Баатырбекович</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Физика"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <div class="teacher-card" data-semester="1,2">
+            <div class="teacher-name">Акыев Данияр Абдырахманович</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Физическая культура и спорт"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+         <div class="teacher-card" data-semester="1">
+            <div class="teacher-name">Матазова Айгерим Бакытовна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Экология"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <div class="teacher-card" data-semester="1">
+            <div class="teacher-name">Эркинбаева Назгуль Абдикаримовна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Электроника"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <div class="teacher-card" data-semester="1">
+            <div class="teacher-name">Мойдунов Тайрь Толонович</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Электротехника"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <!-- semester 2 -->
+        <div class="teacher-card" data-semester="2">
+            <div class="teacher-name">Маликова Зирек Турдалиевна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Введение в ГИС"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <div class="teacher-card" data-semester="2">
+            <div class="teacher-name">Кадырбердиева Бусалима Матазовна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Иностранный язык"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+          <div class="teacher-card" data-semester="2">
+            <div class="teacher-name">Хабибуллаева Назгуль Зулумбековна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Иностранный язык"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+            <div class="teacher-card" data-semester="2">
+            <div class="teacher-name">Кудайберди кызы Майрамгүл</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Информатика"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <div class="teacher-card" data-semester="2">
+            <div class="teacher-name">Зулпуев Ашим Зулпуевич</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "Манасоведение"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>     
+        <div class="teacher-card" data-semester="2">
+            <div class="teacher-name">Мамажакыпова Гулзара Турдубаевна</div>
+            <div class="teacher-subject">Преподаватель по дисциплине "ЭВМ и периферийный устройства"</div>
+            <div class="teacher-degree">Экзамен</div>
+        </div>
+        <!-- semester 3 -->
+     </div>
+</section> 
+
+    <script>
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        // Открытие и закрытие меню по клику на гамбургер
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Автоматическое закрытие меню при клике на любую ссылку
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Плавное раскрытие карточек в секции "Образовательная программа"
+        function toggleCard(clickedCard) {
+            // Закрываем остальные карточки при открытии новой (если нужно)
+            document.querySelectorAll('.boxes-container .box-card').forEach(card => {
+                if (card !== clickedCard) {
+                    card.classList.remove('active');
+                }
+            });
+
+            // Переключаем текущую карточку
+            clickedCard.classList.toggle('active');
+        }
+
+        // theacher section code
+    document.addEventListener('DOMContentLoaded', () => {
+  const select = document.getElementById('semesterSelect');
+  const trigger = select.querySelector('.custom-select__trigger');
+  const options = select.querySelectorAll('.custom-option');
+  const selectedText = document.getElementById('selectedText');
+  const teacherCards = document.querySelectorAll('.teacher-card');
+
+  // Открытие / закрытие меню по клику
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    select.classList.toggle('open');
+  });
+
+  // Выбор семестра и фильтрация карточек
+  options.forEach(option => {
+    option.addEventListener('click', () => {
+      // Обновляем активный класс у пунктов меню
+      options.forEach(opt => opt.classList.remove('selected'));
+      option.classList.add('selected');
+
+      // Меняем текст в кнопке
+      selectedText.textContent = option.textContent;
+      select.classList.remove('open');
+
+      const chosenSemester = option.getAttribute('data-value');
+
+      // Фильтруем преподавателей
+      teacherCards.forEach(card => {
+        const semesters = card.getAttribute('data-semester').split(',').map(s => s.trim());
+        
+        if (chosenSemester === 'all' || semesters.includes(chosenSemester)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // Закрывать выпадающий список при клике в любое другое место страницы
+  document.addEventListener('click', (e) => {
+    if (!select.contains(e.target)) {
+      select.classList.remove('open');
+    }
+  });
+});
+    </script>
+</body>
+</html>
